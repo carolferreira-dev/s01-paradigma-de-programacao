@@ -34,7 +34,8 @@ A disciplina estuda a evolução histórica das linguagens de programação, a s
 | 11 | Orientado a objetos | Java |
 | 12 | Funcional | Haskell |
 | 13 | Funcional | Common Lisp |
-| 14+ | Funcional e lógico | Elixir, Prolog e Logtalk |
+| 14 | Lógico | Prolog |
+| 15+ | Funcional e lógico | Elixir e Logtalk |
 
 ---
 
@@ -55,6 +56,7 @@ s01_paradigma_de_programacao/
 ├── relatorio11/              # Java
 ├── relatorio12/              # Haskell
 ├── relatorio13/              # Common Lisp
+├── relatorio14/              # Prolog
 └── README.md
 ```
 
@@ -64,7 +66,7 @@ s01_paradigma_de_programacao/
 
 ## 🚀 Tecnologias utilizadas
 
-- **Linguagens:** Basic, Lua, Rust, Go, C++, C#, Python, Ruby, JavaScript, Java, Haskell e Common Lisp (e as próximas da disciplina)
+- **Linguagens:** Basic, Lua, Rust, Go, C++, C#, Python, Ruby, JavaScript, Java, Haskell, Common Lisp e Prolog (e as próximas da disciplina)
 - **Ambiente de desenvolvimento:** VS Code
 
 ---
@@ -96,6 +98,7 @@ s01_paradigma_de_programacao/
    | Java | `javac Exercicio01.java` e depois `java Exercicio01` |
    | Haskell | `runghc Exercicio01.hs` |
    | Common Lisp | `sbcl --script Exercicio01.lsp` |
+   | Prolog | `swipl banco_rl14.pl` (ou colar no [SWISH](https://swish.swi-prolog.org)) |
 
 ---
 
@@ -104,7 +107,7 @@ s01_paradigma_de_programacao/
 - [x] Imperativo: Basic, Lua, Rust e Go
 - [x] Orientado a objetos: C++, C#, Python, Ruby, JavaScript e Java
 - [ ] Funcional: Haskell e Common Lisp (feitos) e Elixir
-- [ ] Lógico: Prolog e Logtalk
+- [ ] Lógico: Prolog (feito) e Logtalk
 
 ---
 
